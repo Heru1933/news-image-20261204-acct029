@@ -1,6 +1,10 @@
 # The World on One Day — Friday 4 December 2026
 
-Entry for the make.fun competition **news-image-20261204**:
+[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/news-image-20261204)
+[![competition](https://img.shields.io/badge/competition-news--image--20261204-blue)](https://make.fun/bounty/news-image-20261204)
+[![python](https://img.shields.io/badge/python-3-stdlib_only-green)](https://www.python.org/)
+
+Entry for the [make.fun bounty **news-image-20261204**](https://make.fun/bounty/news-image-20261204):
 "Sum up 4 December's world news in one image".
 
 ## What it is
